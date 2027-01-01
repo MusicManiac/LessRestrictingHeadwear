@@ -11,7 +11,6 @@
 		<Company>MusicManiac</Company>
 		<Copyright>Copyright (c) 2023-2026 MusicManiac</Copyright>
 		<GenerateAssemblyInfo>false</GenerateAssemblyInfo>
-		<SptPath Condition="'$(SptPath)' == ''">D:\Escape from Tarkov (SPT 5.0)\SPT_Runtime</SptPath>
 		<OutputPath>$(SptPath)\user\mods\LessRestrictingHeadwear\</OutputPath>
 		<AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
 		<DebugType>none</DebugType>
